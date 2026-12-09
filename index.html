@@ -14,7 +14,7 @@
   <!-- FontAwesome 6 Free -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
 </head>
 <body>
   <!-- Barra de progreso de lectura -->
@@ -58,7 +58,10 @@
     <!-- ================= HERO ================= -->
     <section class="hero" id="inicio">
       <div class="hero__bg" aria-hidden="true">
-        <img src="assets/img/hero-puzzle.jpg" alt="" class="hero__img">
+        <picture>
+          <source media="(max-width: 960px)" srcset="assets/img/hero-puzzle-mobile.jpg">
+          <img src="assets/img/hero-puzzle.jpg" alt="" class="hero__img">
+        </picture>
         <div class="hero__overlay"></div>
       </div>
 
@@ -82,11 +85,6 @@
             </a>
           </div>
         </div>
-      </div>
-
-      <!-- Imagen visible en bloque limpio para vista móvil -->
-      <div class="hero__mobile-visual" aria-hidden="true">
-        <img src="assets/img/hero-puzzle.jpg" alt="">
       </div>
     </section>
 
