@@ -1510,27 +1510,47 @@ ul {
 
   .hero {
     min-height: 100svh;
-    padding: 96px 0 260px;
-    align-items: flex-start;
-    background-color: #F2F3F5;
+    padding: 92px 0 26px;
+    align-items: stretch;
+    background-color: #DCE0E5;
+  }
+
+  .hero__bg {
+    bottom: 64px;
   }
 
   .hero__img {
-    object-position: center bottom;
+    object-position: center 82%;
   }
 
   .hero__overlay {
     background: linear-gradient(
       to bottom,
-      rgba(244, 245, 247, 0.96) 0%,
-      rgba(244, 245, 247, 0.88) 46%,
-      rgba(244, 245, 247, 0.15) 64%,
-      rgba(244, 245, 247, 0) 76%
+      rgba(244, 245, 247, 0.97) 0%,
+      rgba(244, 245, 247, 0.88) 42%,
+      rgba(244, 245, 247, 0.10) 58%,
+      rgba(244, 245, 247, 0) 78%,
+      rgba(220, 224, 229, 0.95) 97%,
+      #DCE0E5 100%
     );
   }
 
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
   .hero__text-col {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
     max-width: 100%;
+  }
+
+  .hero__actions {
+    margin-top: auto;
+    padding-top: 200px;
   }
 
   .enfoque__header,
@@ -1566,27 +1586,36 @@ ul {
 
   .hero {
     min-height: 100svh;
-    padding: 88px 0 250px;
+    padding: 84px 0 22px;
+  }
+
+  .hero__bg {
+    bottom: 60px;
   }
 
   .hero__bar {
-    margin-bottom: 14px;
+    margin-bottom: 12px;
   }
 
   .hero__title {
-    font-size: clamp(2.1rem, 8.2vw, 2.65rem);
-    margin-bottom: 14px;
+    font-size: clamp(2rem, 7.8vw, 2.5rem);
+    margin-bottom: 12px;
   }
 
   .hero__subtitle {
-    font-size: 0.92rem;
-    line-height: 1.52;
-    margin-bottom: 20px;
+    font-size: 0.9rem;
+    line-height: 1.48;
+    margin-bottom: 16px;
+  }
+
+  .hero__actions {
+    padding-top: 190px;
   }
 
   .hero__actions .btn--lg {
-    padding: 12px 22px;
-    font-size: 0.9rem;
+    width: 100%;
+    padding: 13px 22px;
+    font-size: 0.92rem;
   }
 
   .servicios__grid,
