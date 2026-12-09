@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grupo Empresarial ABRACOR — Respaldo estratégico para el crecimiento de tu empresa. Soluciones especializadas en materia fiscal, legal, administrativa, financiera y tecnológica.">
+  <title>Grupo Empresarial ABRACOR | Respaldo Estratégico Empresarial</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Serif institucional) + Manrope (Sans limpia) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 Free -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Barra de progreso de lectura -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__logo" aria-label="Inicio — Grupo Empresarial ABRACOR">
+        <img src="assets/img/abracor_logo.png" alt="Grupo Empresarial ABRACOR" width="210" height="52">
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Navegación principal">
+        <ul class="navbar__list">
+          <li><a href="#inicio" class="navbar__link is-active">Inicio</a></li>
+          <li><a href="#nosotros" class="navbar__link">Nosotros</a></li>
+          <li><a href="#servicios" class="navbar__link">Servicios</a></li>
+          <li><a href="#enfoque" class="navbar__link">Enfoque</a></li>
+          <li><a href="#por-que-abracor" class="navbar__link">¿Por qué Abracor?</a></li>
+          <li><a href="#contacto" class="navbar__link">Contacto</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn--gold navbar__cta-mobile">
+          Solicitar asesoría <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#contacto" class="btn btn--gold navbar__cta">
+          Solicitar asesoría <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="navbar__toggle" id="navToggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/hero-architecture.jpg" alt="" class="hero__img">
+        <div class="hero__overlay"></div>
+        <div class="hero__grid"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__text-col" data-reveal="up">
+          <div class="eyebrow eyebrow--light">
+            <span class="eyebrow__line"></span>
+            <span>GRUPO EMPRESARIAL ABRACOR</span>
+          </div>
+
+          <h1 class="hero__title">
+            Respaldo estratégico para el crecimiento <span class="text-gold">de tu empresa<span class="accent-dot">.</span></span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Integramos soluciones especializadas en materia fiscal, legal, administrativa, financiera y tecnológica para acompañar a las empresas en sus decisiones, operaciones y proyectos.
+          </p>
+
+          <p class="hero__lead">
+            En <strong>GRUPO EMPRESARIAL ABRACOR</strong> reunimos distintas áreas de conocimiento para brindar asesoría, consultoría y apoyo empresarial con una visión integral. Trabajamos para contribuir al orden, la continuidad y el desarrollo de las organizaciones.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#servicios" class="btn btn--gold btn--lg">
+              Conoce nuestros servicios <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#nosotros" class="btn btn--outline-light btn--lg">
+              Quiénes somos
+            </a>
+          </div>
+        </div>
+
+        <!-- Tarjeta lateral interactiva de pilares en Hero -->
+        <aside class="hero__panel" data-reveal="left" aria-label="Resumen estratégico">
+          <div class="hero-card">
+            <div class="hero-card__header">
+              <span class="hero-card__tag" id="heroSlideTag">// VISIÓN INTEGRAL</span>
+              <div class="hero-card__dots" role="tablist" aria-label="Destacados estratégicos">
+                <button class="hero-dot is-active" type="button" data-slide="0" aria-label="Pilar 1: Soluciones multidisciplinarias" aria-selected="true"></button>
+                <button class="hero-dot" type="button" data-slide="1" aria-label="Pilar 2: Orden y continuidad" aria-selected="false"></button>
+                <button class="hero-dot" type="button" data-slide="2" aria-label="Pilar 3: Acompañamiento experto" aria-selected="false"></button>
+              </div>
+            </div>
+            <h2 class="hero-card__title" id="heroSlideTitle">8 áreas de especialidad bajo una misma dirección</h2>
+            <p class="hero-card__desc" id="heroSlideDesc">
+              Centralizamos la consultoría fiscal, legal, financiera, operativa y tecnológica para que tu organización tome decisiones con certidumbre.
+            </p>
+            <div class="hero-card__metrics">
+              <div class="metric-item">
+                <span class="metric-item__num">8</span>
+                <span class="metric-item__label">Áreas clave</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-item__num">5</span>
+                <span class="metric-item__label">Etapas de atención</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-item__num">360°</span>
+                <span class="metric-item__label">Enfoque integral</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE DE CAPACIDADES ================= -->
+    <div class="marquee" aria-label="Áreas de especialidad">
+      <div class="marquee__track">
+        <span>FISCAL Y CONTABLE</span>
+        <span class="marquee__sep">•</span>
+        <span>LEGAL Y CORPORATIVO</span>
+        <span class="marquee__sep">•</span>
+        <span>ADMINISTRACIÓN Y GESTIÓN</span>
+        <span class="marquee__sep">•</span>
+        <span>RECURSOS HUMANOS Y CAPACITACIÓN</span>
+        <span class="marquee__sep">•</span>
+        <span>FINANZAS Y RIESGOS</span>
+        <span class="marquee__sep">•</span>
+        <span>TECNOLOGÍA Y CIBERSEGURIDAD</span>
+        <span class="marquee__sep">•</span>
+        <span>PROPIEDAD INTELECTUAL</span>
+        <span class="marquee__sep">•</span>
+        <span>INTERMEDIACIÓN COMERCIAL</span>
+        <span class="marquee__sep">•</span>
+        <!-- Duplicado para bucle continuo -->
+        <span>FISCAL Y CONTABLE</span>
+        <span class="marquee__sep">•</span>
+        <span>LEGAL Y CORPORATIVO</span>
+        <span class="marquee__sep">•</span>
+        <span>ADMINISTRACIÓN Y GESTIÓN</span>
+        <span class="marquee__sep">•</span>
+        <span>RECURSOS HUMANOS Y CAPACITACIÓN</span>
+        <span class="marquee__sep">•</span>
+        <span>FINANZAS Y RIESGOS</span>
+        <span class="marquee__sep">•</span>
+        <span>TECNOLOGÍA Y CIBERSEGURIDAD</span>
+        <span class="marquee__sep">•</span>
+        <span>PROPIEDAD INTELECTUAL</span>
+        <span class="marquee__sep">•</span>
+        <span>INTERMEDIACIÓN COMERCIAL</span>
+        <span class="marquee__sep">•</span>
+      </div>
+    </div>
+
+    <!-- ================= NOSOTROS ================= -->
+    <section class="section nosotros" id="nosotros">
+      <div class="nosotros__layout">
+        <!-- Imagen izquierda con corte diagonal dorado -->
+        <div class="nosotros__media" data-reveal="right">
+          <div class="diagonal-frame">
+            <img src="assets/img/nosotros-desk.jpg" alt="Escritorio ejecutivo de consultoría estratégica en Grupo Empresarial ABRACOR" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Contenido central + Valores a la derecha -->
+        <div class="container nosotros__container">
+          <div class="nosotros__grid">
+            <div class="nosotros__content" data-reveal="up">
+              <div class="eyebrow">
+                <span class="eyebrow__line"></span>
+                <span>// NOSOTROS</span>
+              </div>
+              <h2 class="section-title">Solidez institucional y visión multidisciplinaria<span class="accent-dot">.</span></h2>
+
+              <!-- Tabs interactivos: Quiénes Somos / Misión / Visión -->
+              <div class="tabs" role="tablist" aria-label="Identidad institucional">
+                <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-tab="quienes">Quiénes somos</button>
+                <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="mision">Misión</button>
+                <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="vision">Visión</button>
+              </div>
+
+              <div class="tab-panels">
+                <div class="tab-panel is-active" id="tab-quienes" role="tabpanel">
+                  <p>
+                    <strong>GRUPO EMPRESARIAL ABRACOR</strong> es una organización orientada a la prestación de servicios de asesoría, consultoría y gestión para empresas y clientes de distintos sectores. Nuestro campo de acción integra áreas fiscales y contables, legales y corporativas, administrativas, financieras, de recursos humanos y tecnológicas.
+                  </p>
+                  <p>
+                    A través de un enfoque multidisciplinario, buscamos acompañar a nuestros clientes en la atención de sus necesidades empresariales, aportando conocimiento especializado y soluciones que contribuyan a una gestión más organizada, informada y eficiente.
+                  </p>
+                </div>
+
+                <div class="tab-panel" id="tab-mision" role="tabpanel" hidden>
+                  <p class="tab-highlight">
+                    Brindar servicios integrales de asesoría, consultoría y gestión empresarial mediante la participación de especialistas en distintas áreas, contribuyendo al fortalecimiento operativo, administrativo y estratégico de nuestros clientes.
+                  </p>
+                </div>
+
+                <div class="tab-panel" id="tab-vision" role="tabpanel" hidden>
+                  <p class="tab-highlight">
+                    Consolidarnos como un grupo empresarial reconocido por la confianza, profesionalismo y capacidad de integrar soluciones especializadas que acompañen el crecimiento y desarrollo de las organizaciones.
+                  </p>
+                </div>
+              </div>
+
+              <a href="#enfoque" class="link-arrow">
+                Conoce nuestro enfoque de trabajo <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <!-- Columna derecha: Valores -->
+            <div class="nosotros__valores" data-reveal="left">
+              <h3 class="valores__heading">Nuestros Valores</h3>
+              <ul class="valores__list">
+                <li class="valor-item">
+                  <span class="valor-item__icon"><i class="fa-regular fa-handshake"></i></span>
+                  <div>
+                    <strong class="valor-item__title">Confianza</strong>
+                    <span class="valor-item__sub">Relaciones sólidas y transparentes</span>
+                  </div>
+                </li>
+                <li class="valor-item">
+                  <span class="valor-item__icon"><i class="fa-solid fa-award"></i></span>
+                  <div>
+                    <strong class="valor-item__title">Profesionalismo</strong>
+                    <span class="valor-item__sub">Rigor técnico en cada especialidad</span>
+                  </div>
+                </li>
+                <li class="valor-item">
+                  <span class="valor-item__icon"><i class="fa-solid fa-shield-halved"></i></span>
+                  <div>
+                    <strong class="valor-item__title">Compromiso</strong>
+                    <span class="valor-item__sub">Acompañamiento real en tus objetivos</span>
+                  </div>
+                </li>
+                <li class="valor-item">
+                  <span class="valor-item__icon"><i class="fa-solid fa-scale-balanced"></i></span>
+                  <div>
+                    <strong class="valor-item__title">Integridad</strong>
+                    <span class="valor-item__sub">Criterio ético en cada decisión</span>
+                  </div>
+                </li>
+                <li class="valor-item">
+                  <span class="valor-item__icon"><i class="fa-solid fa-users-gear"></i></span>
+                  <div>
+                    <strong class="valor-item__title">Colaboración</strong>
+                    <span class="valor-item__sub">Sinergia entre áreas especializadas</span>
+                  </div>
+                </li>
+                <li class="valor-item">
+                  <span class="valor-item__icon"><i class="fa-solid fa-compass"></i></span>
+                  <div>
+                    <strong class="valor-item__title">Responsabilidad</strong>
+                    <span class="valor-item__sub">Cumplimiento y seguimiento puntual</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section class="section section--gray servicios" id="servicios">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal="up">
+          <div class="eyebrow eyebrow--center">
+            <span class="eyebrow__line"></span>
+            <span>// ÁREAS DE ESPECIALIDAD</span>
+            <span class="eyebrow__line"></span>
+          </div>
+          <h2 class="section-title">Nuestros servicios<span class="accent-dot">.</span></h2>
+          <p class="section-subtitle">
+            En ABRACOR integramos distintas especialidades para atender necesidades empresariales desde una perspectiva amplia. Nuestros servicios comprenden asesoría, consultoría, representación, implementación de soluciones y acompañamiento en procesos específicos.
+          </p>
+        </div>
+
+        <div class="servicios__grid">
+          <!-- Servicio 1 -->
+          <article class="service-card" data-service="fiscal" tabindex="0" role="button" aria-label="Ver detalle de Servicios fiscales y contables" data-reveal="up">
+            <div class="service-card__top">
+              <div class="service-card__icon"><i class="fa-solid fa-calculator"></i></div>
+              <span class="service-card__num">01</span>
+            </div>
+            <h3 class="service-card__title">Servicios fiscales y contables</h3>
+            <p class="service-card__excerpt">Control financiero, contabilidad, auditoría e implementación de sistemas contables y administrativos.</p>
+            <span class="service-card__more">Explorar alcance <i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <!-- Servicio 2 -->
+          <article class="service-card" data-service="legal" tabindex="0" role="button" aria-label="Ver detalle de Servicios legales y corporativos" data-reveal="up">
+            <div class="service-card__top">
+              <div class="service-card__icon"><i class="fa-solid fa-scale-balanced"></i></div>
+              <span class="service-card__num">02</span>
+            </div>
+            <h3 class="service-card__title">Servicios legales y corporativos</h3>
+            <p class="service-card__excerpt">Consultoría jurídica fiscal, mercantil, bancaria, corporativa, elaboración de contratos y defensa legal.</p>
+            <span class="service-card__more">Explorar alcance <i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <!-- Servicio 3 -->
+          <article class="service-card" data-service="administracion" tabindex="0" role="button" aria-label="Ver detalle de Administración y gestión empresarial" data-reveal="up">
+            <div class="service-card__top">
+              <div class="service-card__icon"><i class="fa-solid fa-sitemap"></i></div>
+              <span class="service-card__num">03</span>
+            </div>
+            <h3 class="service-card__title">Administración y gestión empresarial</h3>
+            <p class="service-card__excerpt">Organización, dirección, planeación, supervisión y mejora continua de procesos operativos.</p>
+            <span class="service-card__more">Explorar alcance <i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <!-- Servicio 4 -->
+          <article class="service-card" data-service="rh" tabindex="0" role="button" aria-label="Ver detalle de Recursos humanos y capacitación" data-reveal="up">
+            <div class="service-card__top">
+              <div class="service-card__icon"><i class="fa-solid fa-users"></i></div>
+              <span class="service-card__num">04</span>
+            </div>
+            <h3 class="service-card__title">Recursos humanos y capacitación</h3>
+            <p class="service-card__excerpt">Gestión de personal, contratos laborales, exámenes psicométricos, cursos y entrenamiento directivo.</p>
+            <span class="service-card__more">Explorar alcance <i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <!-- Servicio 5 -->
+          <article class="service-card" data-service="finanzas" tabindex="0" role="button" aria-label="Ver detalle de Finanzas y gestión de riesgos" data-reveal="up">
+            <div class="service-card__top">
+              <div class="service-card__icon"><i class="fa-solid fa-chart-line"></i></div>
+              <span class="service-card__num">05</span>
+            </div>
+            <h3 class="service-card__title">Finanzas y gestión de riesgos</h3>
+            <p class="service-card__excerpt">Soluciones financieras, análisis de riesgos y estudios técnicos y económicos a la medida.</p>
+            <span class="service-card__more">Explorar alcance <i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <!-- Servicio 6 -->
+          <article class="service-card" data-service="tecnologia" tabindex="0" role="button" aria-label="Ver detalle de Tecnología, software y ciberseguridad" data-reveal="up">
+            <div class="service-card__top">
+              <div class="service-card__icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <span class="service-card__num">06</span>
+            </div>
+            <h3 class="service-card__title">Tecnología, software y ciberseguridad</h3>
+            <p class="service-card__excerpt">Desarrollo y mantenimiento de software, sistemas de gestión de información y protección digital.</p>
+            <span class="service-card__more">Explorar alcance <i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <!-- Servicio 7 -->
+          <article class="service-card" data-service="pi" tabindex="0" role="button" aria-label="Ver detalle de Propiedad intelectual y gestión especializada" data-reveal="up">
+            <div class="service-card__top">
+              <div class="service-card__icon"><i class="fa-solid fa-copyright"></i></div>
+              <span class="service-card__num">07</span>
+            </div>
+            <h3 class="service-card__title">Propiedad intelectual y gestión especializada</h3>
+            <p class="service-card__excerpt">Derechos de autor, patentes, marcas, nombres comerciales y representación ante autoridades.</p>
+            <span class="service-card__more">Explorar alcance <i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <!-- Servicio 8 -->
+          <article class="service-card" data-service="representacion" tabindex="0" role="button" aria-label="Ver detalle de Representación e intermediación comercial" data-reveal="up">
+            <div class="service-card__top">
+              <div class="service-card__icon"><i class="fa-solid fa-briefcase"></i></div>
+              <span class="service-card__num">08</span>
+            </div>
+            <h3 class="service-card__title">Representación e intermediación comercial</h3>
+            <p class="service-card__excerpt">Mediación, intermediación, comisiones mercantiles y representación de personas físicas y morales.</p>
+            <span class="service-card__more">Explorar alcance <i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ENFOQUE DE TRABAJO ================= -->
+    <section class="section enfoque" id="enfoque">
+      <div class="container">
+        <div class="enfoque__header" data-reveal="up">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow__line"></span>
+              <span>// ENFOQUE DE TRABAJO</span>
+            </div>
+            <h2 class="section-title">Metodología de atención en 5 etapas<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="enfoque__intro">
+            En ABRACOR buscamos comprender las necesidades de cada cliente para identificar el área de especialidad que corresponde y definir el tipo de asesoría, consultoría o servicio que puede atender su requerimiento.
+          </p>
+        </div>
+
+        <div class="stepper" data-reveal="up">
+          <div class="stepper__nav" role="tablist" aria-label="Etapas del proceso de atención">
+            <button class="step-btn is-active" type="button" role="tab" aria-selected="true" data-step="0">
+              <span class="step-btn__num">01</span>
+              <span class="step-btn__label">Diagnóstico inicial</span>
+            </button>
+            <button class="step-btn" type="button" role="tab" aria-selected="false" data-step="1">
+              <span class="step-btn__num">02</span>
+              <span class="step-btn__label">Canalización técnica</span>
+            </button>
+            <button class="step-btn" type="button" role="tab" aria-selected="false" data-step="2">
+              <span class="step-btn__num">03</span>
+              <span class="step-btn__label">Alcance y plan</span>
+            </button>
+            <button class="step-btn" type="button" role="tab" aria-selected="false" data-step="3">
+              <span class="step-btn__num">04</span>
+              <span class="step-btn__label">Implementación</span>
+            </button>
+            <button class="step-btn" type="button" role="tab" aria-selected="false" data-step="4">
+              <span class="step-btn__num">05</span>
+              <span class="step-btn__label">Seguimiento</span>
+            </button>
+          </div>
+
+          <div class="stepper__display">
+            <div class="stepper__progress-bar">
+              <div class="stepper__progress-fill" id="stepProgressFill"></div>
+            </div>
+            <div class="stepper__card" id="stepDisplay">
+              <div class="stepper__badge">ETAPA <span id="stepNumber">01</span> / 05</div>
+              <h3 class="stepper__title" id="stepTitle">Conocimiento de las necesidades y objetivos del cliente</h3>
+              <p class="stepper__desc" id="stepDesc">
+                Escuchamos a fondo el contexto operativo, fiscal, legal o tecnológico de tu organización para entender tus prioridades y metas estratégicas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ¿POR QUÉ ABRACOR? ================= -->
+    <section class="por-que" id="por-que-abracor">
+      <div class="por-que__watermark" aria-hidden="true">
+        <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M100 12L188 168H12L100 12Z" stroke="currentColor" stroke-width="6"/>
+          <path d="M100 54L150 144H50L100 54Z" stroke="currentColor" stroke-width="4"/>
+        </svg>
+      </div>
+
+      <div class="container por-que__grid">
+        <div class="por-que__intro" data-reveal="right">
+          <div class="eyebrow eyebrow--light">
+            <span class="eyebrow__line"></span>
+            <span>// DIFERENCIADORES</span>
+          </div>
+          <h2 class="section-title section-title--light">¿Por qué ABRACOR<span class="accent-dot">?</span></h2>
+          <p class="por-que__lead">
+            Una visión integral para atender distintas necesidades empresariales. En ABRACOR reunimos especialidades que permiten abordar asuntos fiscales, legales, administrativos, financieros y tecnológicos desde una perspectiva coordinada.
+          </p>
+        </div>
+
+        <div class="por-que__pillars" data-reveal="left">
+          <div class="pillar-item">
+            <div class="pillar-item__icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3 class="pillar-item__title">Visión multidisciplinaria</h3>
+            <p class="pillar-item__desc">Integramos distintas áreas de conocimiento para comprender las necesidades de cada organización.</p>
+          </div>
+          <div class="pillar-item">
+            <div class="pillar-item__icon"><i class="fa-solid fa-user-tie"></i></div>
+            <h3 class="pillar-item__title">Atención especializada</h3>
+            <p class="pillar-item__desc">Cada requerimiento puede canalizarse al área correspondiente según su naturaleza y alcance.</p>
+          </div>
+          <div class="pillar-item">
+            <div class="pillar-item__icon"><i class="fa-solid fa-chart-column"></i></div>
+            <h3 class="pillar-item__title">Enfoque empresarial</h3>
+            <p class="pillar-item__desc">Orientamos nuestros servicios a las necesidades de operación, organización y desarrollo de las empresas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section class="section contacto" id="contacto">
+      <div class="contacto__layout">
+        <div class="contacto__media" data-reveal="right">
+          <div class="diagonal-frame">
+            <img src="assets/img/contacto-boardroom.jpg" alt="Sala de juntas ejecutiva de Grupo Empresarial ABRACOR" loading="lazy">
+          </div>
+        </div>
+
+        <div class="container contacto__container">
+          <div class="contacto__grid">
+            <div class="contacto__info" data-reveal="up">
+              <div class="eyebrow">
+                <span class="eyebrow__line"></span>
+                <span>// CONTACTO</span>
+              </div>
+              <h2 class="section-title">Hablemos de los objetivos de tu empresa<span class="accent-dot">.</span></h2>
+              <p class="contacto__desc">
+                En <strong>GRUPO EMPRESARIAL ABRACOR</strong> podemos orientarte sobre nuestras áreas de especialidad y los servicios que pueden atender las necesidades de tu organización. Ponte en contacto con nosotros.
+              </p>
+
+              <div class="contact-pills">
+                <div class="contact-pill">
+                  <span class="contact-pill__icon"><i class="fa-solid fa-phone"></i></span>
+                  <div>
+                    <span class="contact-pill__label">Teléfono</span>
+                    <strong class="contact-pill__val">[PENDIENTE]</strong>
+                  </div>
+                </div>
+                <div class="contact-pill">
+                  <span class="contact-pill__icon"><i class="fa-solid fa-envelope"></i></span>
+                  <div>
+                    <span class="contact-pill__label">Correo electrónico</span>
+                    <strong class="contact-pill__val">[PENDIENTE]</strong>
+                  </div>
+                </div>
+                <div class="contact-pill">
+                  <span class="contact-pill__icon"><i class="fa-solid fa-location-dot"></i></span>
+                  <div>
+                    <span class="contact-pill__label">Dirección</span>
+                    <strong class="contact-pill__val">[PENDIENTE]</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contacto__form-wrap" data-reveal="left">
+              <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="nombre">Nombre completo *</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Roberto Garza" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="empresa">Empresa u organización</label>
+                    <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa">
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="correo">Correo electrónico *</label>
+                    <input type="email" id="correo" name="correo" placeholder="nombre@empresa.com" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="10 dígitos">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="area">Área de especialidad de interés</label>
+                  <select id="area" name="area">
+                    <option value="">Selecciona un área (opcional)</option>
+                    <option value="fiscal">Servicios fiscales y contables</option>
+                    <option value="legal">Servicios legales y corporativos</option>
+                    <option value="administracion">Administración y gestión empresarial</option>
+                    <option value="rh">Recursos humanos y capacitación</option>
+                    <option value="finanzas">Finanzas y gestión de riesgos</option>
+                    <option value="tecnologia">Tecnología, software y ciberseguridad</option>
+                    <option value="pi">Propiedad intelectual y gestión especializada</option>
+                    <option value="representacion">Representación e intermediación comercial</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="mensaje">Mensaje *</label>
+                  <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos brevemente sobre los requerimientos o proyectos de tu empresa..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--navy btn--full btn--lg">
+                  Enviar mensaje <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#inicio" class="footer__logo" aria-label="Grupo Empresarial ABRACOR">
+          <img src="assets/img/abracor_logo_bco.png" alt="Grupo Empresarial ABRACOR" width="210" height="52">
+        </a>
+
+        <nav class="footer__nav" aria-label="Navegación pie de página">
+          <a href="#inicio">Inicio</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#enfoque">Enfoque</a>
+          <a href="#por-que-abracor">¿Por qué Abracor?</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="footer__social">
+          <a href="#contacto" class="social-circle" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#contacto" class="social-circle" aria-label="Contacto directo"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__divider"></div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          GRUPO EMPRESARIAL ABRACOR &copy; 2026 <span class="footer__slash">//</span> RESPALDO ESTRATÉGICO EMPRESARIAL
+        </p>
+        <button type="button" class="footer__privacy-btn" id="openPrivacyModal">
+          AVISO DE PRIVACIDAD
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL DE DETALLE DE SERVICIO ================= -->
+  <div class="modal" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalServiceTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Cerrar detalle de servicio">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal__header">
+        <span class="modal__eyebrow" id="modalServiceNum">// ÁREA 01</span>
+        <h3 class="modal__title" id="modalServiceTitle">Título del servicio</h3>
+      </div>
+      <div class="modal__body">
+        <p class="modal__desc" id="modalServiceDesc"></p>
+        <h4 class="modal__sub">Alcance clave:</h4>
+        <ul class="modal__list" id="modalServiceList"></ul>
+      </div>
+      <div class="modal__footer">
+        <button type="button" class="btn btn--gold btn--full" id="modalSelectServiceBtn">
+          Solicitar asesoría en esta área <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL DE AVISO DE PRIVACIDAD ================= -->
+  <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="modalPrivacyTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Cerrar aviso de privacidad">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal__header">
+        <span class="modal__eyebrow">// INFORMACIÓN LEGAL</span>
+        <h3 class="modal__title" id="modalPrivacyTitle">Aviso de Privacidad</h3>
+      </div>
+      <div class="modal__body">
+        <p class="modal__desc">
+          <strong>GRUPO EMPRESARIAL ABRACOR</strong> es responsable del tratamiento de los datos personales que nos proporciones a través de este sitio web. La información recabada en el formulario de contacto (nombre, empresa, correo electrónico, teléfono y mensaje) se utilizará exclusivamente para atender tu solicitud de información, asesoría o consultoría empresarial.
+        </p>
+        <p class="modal__desc">
+          En ningún caso compartiremos o transferiremos tus datos con terceros sin tu consentimiento expreso, salvo las excepciones previstas por la legislación aplicable. Para ejercer tus derechos ARCO (Acceso, Rectificación, Cancelación u Oposición), comunícate a través de nuestros canales oficiales de contacto.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
